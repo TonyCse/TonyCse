@@ -1,7 +1,12 @@
 <!--
   Profil GitHub de Tony Cseresznyak, dans la DA du portfolio : https://tony-cseresznyak.vercel.app/
-  Images : /assets (gen.py pour les SVG fixes, scripts/build-github-svg.mjs pour l'activité, régénérée chaque nuit)
+  Tout le contenu est dans une seule cellule de tableau : sa bordure sert de grande carte autour du profil.
+  Images : /assets ; les stats (assets/github-*.svg) sont régénérées chaque nuit par scripts/build-github-svg.mjs.
 -->
+
+<table>
+<tr>
+<td>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
@@ -31,49 +36,14 @@ Développeur full-stack junior, le front est mon terrain de jeu. J'aime transfor
   <img alt="projets" src="assets/titre-projets-light.svg" height="28">
 </picture>
 
-<a href="https://www.bibliotech-app.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/projets/bibliotech-dark.webp">
-    <img alt="BiblioTech : l'accueil du site et l'étagère en 3D" src="assets/projets/bibliotech-light.webp" width="100%">
-  </picture>
-</a>
+<a href="https://www.bibliotech-app.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/carte-bibliotech-dark.webp"><img alt="BiblioTech, en ligne : la bibliothèque des talents tech, chaque profil est un livre rangé sur une étagère en 3D. Next.js, Three.js, API Gemini, Prisma." src="assets/projets/carte-bibliotech-light.webp" width="100%"></picture></a>
 
-**[BiblioTech](https://www.bibliotech-app.com/)** &nbsp; <sub>`en ligne`</sub>  
-La bibliothèque des talents tech : chaque profil est un livre rangé sur une étagère en 3D, à prendre, ouvrir et feuilleter. Tu envoies ton CV, Gemini remplit le profil.  
-`Next.js` `Three.js` `API Gemini` `Prisma`
+<a href="https://www.gl-hf.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/carte-glhf-dark.webp"><img alt="GLHF, en ligne : plateforme esports pour créer, gérer et rejoindre des tournois en ligne, mon projet de fin d'études." src="assets/projets/carte-glhf-light.webp" width="49%"></picture></a>
+<a href="https://desklib.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/carte-desklib-dark.webp"><img alt="Desk'lib, en ligne : réservation de bureaux en flex office sur un plan d'étage interactif." src="assets/projets/carte-desklib-light.webp" width="49%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/carte-home-os-dark.webp"><img alt="Home OS, en ligne : l'appart modélisé en voxels et tout ce qui le fait tourner, routines, inventaire, courses, dépenses et entretien." src="assets/projets/carte-home-os-light.webp" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/carte-page-builder-dark.webp"><img alt="Page builder, en local : la bibliothèque de composants réutilisables créée pour l'équipe Spider-VO, moins 70 % sur le temps d'intégration." src="assets/projets/carte-page-builder-light.webp" width="49%"></picture>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://www.gl-hf.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/glhf-dark.webp"><img alt="GLHF : l'accueil et la liste des tournois" src="assets/projets/glhf-light.webp" width="100%"></picture></a>
-<br><b><a href="https://www.gl-hf.site/">GLHF</a></b> &nbsp; <sub><code>en ligne</code></sub><br>
-Plateforme esports pour créer, gérer et rejoindre des tournois en ligne. Mon projet de fin d'études.<br>
-<code>Brackets</code> <code>Abonnements</code> <code>Dashboard admin</code><br>
-<a href="https://presentation-glhf.vercel.app/">présentation ↗</a> · <a href="https://github.com/TonyCse/GLHF">code ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://desklib.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/desklib-dark.webp"><img alt="Desk'lib : le plan d'étage en 3D" src="assets/projets/desklib-light.webp" width="100%"></picture></a>
-<br><b><a href="https://desklib.vercel.app/">Desk'lib</a></b> &nbsp; <sub><code>en ligne</code></sub><br>
-Outil interne de réservation de bureaux en flex office : on choisit sa place sur un plan d'étage interactif.<br>
-<code>TypeScript</code> <code>Monorepo</code> <code>Playwright</code> <code>Docker</code><br>
-<a href="https://github.com/TonyCse/desklib">code ↗</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/home-os-dark.webp"><img alt="Home OS : l'appartement modélisé en voxels" src="assets/projets/home-os-light.webp" width="100%"></picture>
-<br><b>Home OS</b> &nbsp; <sub><code>en ligne</code></sub><br>
-L'appart modélisé en voxels, en 3D, et tout ce qui le fait tourner : routines, inventaire des placards et du frigo, liste de courses, dépenses et entretien.<br>
-<code>Next.js</code> <code>Three.js</code> <code>Prisma</code> <code>Web Push</code>
-</td>
-<td width="50%" valign="top">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/page-builder-dark.webp"><img alt="Page builder : le panneau des composants et l'écran de démarrage" src="assets/projets/page-builder-light.webp" width="100%"></picture>
-<br><b>Page builder</b> &nbsp; <sub><code>en local</code></sub><br>
-La bibliothèque de composants réutilisables créée pour l'équipe Spider-VO : −70 % sur le temps d'intégration des sites.<br>
-<code>HTML</code> <code>CSS</code> <code>JavaScript</code>
-</td>
-</tr>
-</table>
+<sub>[`GLHF : présentation ↗`](https://presentation-glhf.vercel.app/) &nbsp; [`GLHF : code ↗`](https://github.com/TonyCse/GLHF) &nbsp; [`Desk'lib : code ↗`](https://github.com/TonyCse/desklib)</sub>
 
 <br>
 
@@ -87,7 +57,7 @@ La bibliothèque de composants réutilisables créée pour l'équipe Spider-VO :
   <img alt="Statistiques GitHub de Tony : contributions, séries, commits, pull requests, dépôts, langages, jours et mois les plus actifs" src="assets/github-light.svg" width="100%">
 </picture>
 
-<p align="right"><img src="assets/mascotte-stats.svg" height="102" alt="La mascotte de Tony remonte ses lunettes en regardant les stats"></p>
+<p align="right"><img src="assets/mascotte-stats.svg" height="102" alt="La mascotte de Tony code sur son laptop et boit son café"></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/titre-contact-dark.svg">
@@ -102,3 +72,7 @@ Alternance, CDI ou simple question : le message arrive directement, on en parle.
 <p align="right"><img src="assets/footer-buddy.svg" height="141" alt="La mascotte de Tony, assise, tape sur son laptop et fait coucou"></p>
 
 <sub>`conçu & codé à la main par Tony · 2026`</sub>
+
+</td>
+</tr>
+</table>
