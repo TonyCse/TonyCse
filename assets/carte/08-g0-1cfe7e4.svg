@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="40" height="449" viewBox="0 0 40 449" role="img" aria-label="">
-<defs><pattern id="d" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#D2D2CB"/></pattern>
-<clipPath id="c"><path d="M0 0H40V449H0Z"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="40" height="449" fill="#F5F5F2"/><rect width="40" height="449" fill="url(#d)"/>
-
-</g><path d="M0.75 0V449" fill="none" stroke="#E1E1DB" stroke-width="1.5"/>
-</svg>
