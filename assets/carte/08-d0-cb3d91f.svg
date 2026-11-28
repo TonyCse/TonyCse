@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="40" height="427" viewBox="0 0 40 427" role="img" aria-label="">
-<defs><pattern id="d" x="10" y="7" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#D2D2CB"/></pattern>
+<defs><pattern id="d" x="10" y="14" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#D2D2CB"/></pattern>
 <clipPath id="c"><path d="M0 0H40V427H0Z"/></clipPath></defs>
 <g clip-path="url(#c)"><rect width="40" height="427" fill="#F5F5F2"/><rect width="40" height="427" fill="url(#d)"/>
 

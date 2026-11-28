@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="60" height="32" viewBox="0 0 60 32" role="img" aria-label="cv ↗">
-<defs><pattern id="d" x="14" y="0" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#D2D2CB"/></pattern>
-<clipPath id="c"><path d="M0 0H60V32H0Z"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="60" height="32" fill="#F5F5F2"/><rect width="60" height="32" fill="url(#d)"/>
-<rect x=".75" y=".75" width="58.5" height="30.5" rx="7" fill="#FFFFFF" stroke="#E1E1DB" stroke-width="1.5"/><path d="M18.1 20.7Q17.1 20.7 16.4 20.2Q15.7 19.8 15.3 19Q14.9 18.1 14.9 17.1Q14.9 16 15.3 15.2Q15.7 14.4 16.4 13.9Q17.1 13.5 18.1 13.5Q18.8 13.5 19.4 13.7Q20 14 20.4 14.5Q20.8 15.1 21 15.8L19.8 15.9Q19.7 15.2 19.2 14.9Q18.7 14.5 18.1 14.5Q17.1 14.5 16.6 15.2Q16.1 15.9 16.1 17.1Q16.1 18.3 16.6 18.9Q17.1 19.6 18.1 19.6Q18.7 19.6 19.2 19.2Q19.7 18.8 19.9 18.1L21 18.1Q20.9 18.9 20.5 19.5Q20.1 20 19.5 20.3Q18.8 20.7 18.1 20.7ZM25 20.5 22.4 13.6H23.6L25.7 19.4L27.8 13.6H28.9L26.4 20.5ZM43.3 17.2 43.3 12.2H38.3L39.3 11.3H44.3V16.3ZM37.7 17.1 43.5 11.4 44.2 12.1 38.4 17.8Z" fill="#121212"/>
-</g>
-</svg>
