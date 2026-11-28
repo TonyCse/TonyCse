@@ -16,7 +16,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Génère assets/github-light.svg et assets/github-dark.svg
+      - name: Génère assets/stats-light.svg et assets/stats-dark.svg
         run: node scripts/build-github-svg.mjs
         env:
           GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
@@ -25,5 +25,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-light.svg assets/github-dark.svg
+          git add assets/stats-light.svg assets/stats-dark.svg
           git diff --cached --quiet || (git commit -m "chore: mise à jour du graphe GitHub" && git push)

@@ -1,7 +1,7 @@
 <!--
   Profil GitHub de Tony Cseresznyak, dans la DA du portfolio : https://tony-cseresznyak.vercel.app/
   Le profil est une seule grande carte, decoupee en bandes d'images (assets/carte) ; les liens sont les morceaux cliquables.
-  Les stats (assets/github-light.svg) sont regenerees chaque nuit par scripts/build-github-svg.mjs.
+  Les stats (assets/stats-light.svg) sont regenerees chaque nuit par scripts/build-github-svg.mjs.
 -->
 
 <p>
@@ -16,7 +16,7 @@
 <img align="top" src="assets/carte/08-maison-360e158.webp" width="415" alt="Home OS, en ligne"><img align="top" src="assets/carte/08-page-builder-297159c.webp" width="415" alt="Page builder, en local"><br>
 <a href="https://presentation-glhf.vercel.app/"><img align="top" src="assets/carte/09-liens-code-0-5cc3f29.svg" width="240" alt="GLHF : présentation ↗"></a><a href="https://github.com/TonyCse/GLHF"><img align="top" src="assets/carte/09-liens-code-1-60b522c.svg" width="140" alt="GLHF : code ↗"></a><a href="https://github.com/TonyCse/desklib"><img align="top" src="assets/carte/09-liens-code-2-ad41691.svg" width="450" alt="Desk'lib : code ↗"></a><br>
 <img align="top" src="assets/carte/10-titre-github-41bfb98.svg" width="830" alt="github / stats"><br>
-<img align="top" src="assets/github-light.svg?v=830" width="830" alt="Statistiques GitHub de Tony : contributions, séries, commits, pull requests, dépôts, langages, jours et mois les plus actifs"><br>
+<img align="top" src="assets/stats-light.svg" width="830" alt="Statistiques GitHub de Tony : contributions, séries, commits, pull requests, dépôts, langages, jours et mois les plus actifs"><br>
 <img align="top" src="assets/carte/11-titre-contact-b9a349c.svg" width="830" alt="contact"><br>
 <img align="top" src="assets/carte/12-contact-8976db0.svg" width="830" alt="Une question, une idée, une offre ? Alternance, CDI ou simple question : le message arrive directement, on en parle."><br>
 <a href="mailto:tonycseresznyak@hotmail.com"><img align="top" src="assets/carte/13-liens-contact-0-5f407ac.svg" width="160" alt="m'écrire ↗"></a><a href="https://www.linkedin.com/in/tony-cseresznyak/"><img align="top" src="assets/carte/13-liens-contact-1-0b731d1.svg" width="120" alt="linkedin ↗"></a><a href="https://tony-cseresznyak.vercel.app/"><img align="top" src="assets/carte/13-liens-contact-2-585fc3c.svg" width="550" alt="portfolio ↗"></a><br>

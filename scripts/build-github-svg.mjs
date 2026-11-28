@@ -250,5 +250,5 @@ const fxIdx = process.argv.indexOf('--fixture');
 const raw = fxIdx > -1 ? JSON.parse(await readFile(process.argv[fxIdx + 1], 'utf8')) : await fetchStats();
 const stats = derive(raw);
 await mkdir(OUT, { recursive: true });
-for (const t of Object.keys(THEMES)) await writeFile(`${OUT}/github-${t}.svg`, slice(render(stats, t), t));
+for (const t of Object.keys(THEMES)) await writeFile(`${OUT}/stats-${t}.svg`, slice(render(stats, t), t));
 console.log(`ok — ${stats.total} contributions, ${stats.active} jours actifs, série max ${stats.longest} j`);
