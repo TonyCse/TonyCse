@@ -110,7 +110,7 @@ function mix(a, b, t) {
 
 function render(s, theme) {
   const c = THEMES[theme];
-  const W = 820, P = 26, CELL = 11, GAP = 3;
+  const W = 750, P = 24, CELL = 10, GAP = 3;
   const parts = [];
   const txt = (x, y, t, { size = 12, fam = MONO, fill = c.muted, anchor = 'start', weight = 400 } = {}) =>
     parts.push(`<text x="${x}" y="${y}" font-family="${fam}" font-size="${size}" font-weight="${weight}" text-anchor="${anchor}" fill="${fill}">${t}</text>`);
@@ -154,7 +154,7 @@ function render(s, theme) {
     followers: [s.followers, 'followers'], since: [s.since, 'sur GitHub depuis'],
   };
   y += 36;
-  const per = 6, tg = 10, tw = (W - 2 * P - (per - 1) * tg) / per, th = 72;
+  const per = 4, tg = 10, tw = (W - 2 * P - (per - 1) * tg) / per, th = 66;
   TILES.forEach((key, i) => {
     const col = i % per, row = Math.floor(i / per);
     const x = P + col * (tw + tg), yy = y + row * (th + tg);
@@ -226,7 +226,7 @@ ${parts.join('\n')}
 }
 
 // ---------------------------------------------------------------- bande pleine largeur de la grande carte du README
-const FULL = 900, MARGIN = 40;
+const FULL = 830, MARGIN = 40;
 function slice(card, theme) {
   const c = THEMES[theme];
   const h = Number(card.match(/height="([\d.]+)"/)[1]);
