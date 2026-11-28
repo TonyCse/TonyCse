@@ -1,50 +1,104 @@
 <!--
-  TONY CSERESZNYAK — profile README
-  Visuals: SVGs in /assets (generator: /scripts/gen.py)
+  Profil GitHub de Tony Cseresznyak, dans la DA du portfolio : https://tony-cseresznyak.vercel.app/
+  Images : /assets (gen.py pour les SVG fixes, scripts/build-github-svg.mjs pour l'activité, régénérée chaque nuit)
 -->
 
-<p><img align="top" width="63.33%" src="./assets/hero-name.svg" alt="Tony Cseresznyak — Full-stack developer, front-end focused. I build interfaces that move." /><img align="top" width="36.66%" src="./assets/hero-avatar.png" alt="Avatar of Tony — Open to work" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Tony Cseresznyak, développeur full stack orienté front end. Je conçois des interfaces claires, rapides et agréables à utiliser." src="assets/header-light.svg" width="100%">
+</picture>
 
-<!-- 01 · ABOUT -->
+Développeur full-stack junior, le front est mon terrain de jeu. J'aime transformer des idées en applications web claires, rapides et fiables, avec une attention particulière pour l'interface et l'expérience utilisateur.
 
-<p align="center">
-  <img src="./assets/header-about.svg" width="100%" alt="01 — About" />
-</p>
+[`portfolio ↗`](https://tony-cseresznyak.vercel.app/) &nbsp; [`cv ↗`](https://tony-cseresznyak.vercel.app/CV_Tony_Cseresznyak_Developpeur_Full_Stack.pdf) &nbsp; [`linkedin ↗`](https://www.linkedin.com/in/tony-cseresznyak/) &nbsp; [`m'écrire ↗`](mailto:tonycseresznyak@hotmail.com)
 
-<p align="center">
-  <img src="./assets/about.svg" width="100%" alt="I'm Tony, a full-stack developer who prefers the front-end. I spent two years at Spider-VO building animated websites for clients, graduated with GLHF and recently launched BiblioTech. Today, I'm open to work." />
-</p>
+<br>
 
-<!-- 02 · STACK -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titre-stack-dark.svg">
+  <img alt="stack / outils" src="assets/titre-stack-light.svg" height="28">
+</picture>
 
-<p align="center">
-  <img src="./assets/header-stack.svg" width="100%" alt="02 — Stack" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Front : React, Next.js, Vue.js, Angular, Tailwind CSS, Sass, GSAP, Vuetify, Bootstrap. Langages : TypeScript, JavaScript, HTML, CSS. Back et data : Prisma, PostgreSQL et Neon, NextAuth, Zod. Outils : Git et GitHub Actions, Vercel, WordPress, Lighthouse. IA : Claude Code, Claude, ChatGPT, Codex, Gemini." src="assets/stack-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="React, Next.js, TypeScript, Tailwind CSS, JavaScript, Three.js, Vue.js, HTML, CSS, Node.js, Prisma, PostgreSQL, MySQL, MongoDB, NextAuth, Zod, Sass, Git, Vercel, Vite" />
-</p>
+<br>
 
-<!-- 03 · WORK -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titre-projets-dark.svg">
+  <img alt="projets" src="assets/titre-projets-light.svg" height="28">
+</picture>
 
-<p align="center">
-  <img src="./assets/header-work.svg" width="100%" alt="03 — Work" />
-</p>
+<a href="https://www.bibliotech-app.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projets/bibliotech-dark.webp">
+    <img alt="BiblioTech : l'accueil du site et l'étagère en 3D" src="assets/projets/bibliotech-light.webp" width="100%">
+  </picture>
+</a>
 
-<p><a href="https://bibliotech-app.vercel.app/" target="_blank"><img align="top" width="49%" src="./assets/project-bibliotech.png" alt="BiblioTech — a 3D shelf of tech talent profiles, each one is a book" /></a><img align="top" width="1.9%" src="./assets/spacer.svg" alt="" /><a href="https://gl-hf.site/" target="_blank"><img align="top" width="49%" src="./assets/project-glhf.png" alt="GLHF — esports tournament platform, my graduation project" /></a><br /><a href="https://tony-cseresznyak.vercel.app/" target="_blank"><img align="top" width="49%" src="./assets/project-portfolio.png" alt="Portfolio — my personal site: about, experience, projects and contact" /></a><img align="top" width="1.9%" src="./assets/spacer.svg" alt="" /><a href="https://pokedex-tony-cseresznyak.vercel.app/" target="_blank"><img align="top" width="49%" src="./assets/project-pokedex.png" alt="Pokédex — search &amp; browse Pokémon with data from PokéAPI" /></a></p>
+**[BiblioTech](https://www.bibliotech-app.com/)** &nbsp; <sub>`en ligne`</sub>  
+La bibliothèque des talents tech : chaque profil est un livre rangé sur une étagère en 3D, à prendre, ouvrir et feuilleter. Tu envoies ton CV, Gemini remplit le profil.  
+`Next.js` `Three.js` `API Gemini` `Prisma`
 
-<!-- 04 · STATS -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.gl-hf.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/glhf-dark.webp"><img alt="GLHF : l'accueil et la liste des tournois" src="assets/projets/glhf-light.webp" width="100%"></picture></a>
+<br><b><a href="https://www.gl-hf.site/">GLHF</a></b> &nbsp; <sub><code>en ligne</code></sub><br>
+Plateforme esports pour créer, gérer et rejoindre des tournois en ligne. Mon projet de fin d'études.<br>
+<code>Brackets</code> <code>Abonnements</code> <code>Dashboard admin</code><br>
+<a href="https://presentation-glhf.vercel.app/">présentation ↗</a> · <a href="https://github.com/TonyCse/GLHF">code ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://desklib.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/desklib-dark.webp"><img alt="Desk'lib : le plan d'étage en 3D" src="assets/projets/desklib-light.webp" width="100%"></picture></a>
+<br><b><a href="https://desklib.vercel.app/">Desk'lib</a></b> &nbsp; <sub><code>en ligne</code></sub><br>
+Outil interne de réservation de bureaux en flex office : on choisit sa place sur un plan d'étage interactif.<br>
+<code>TypeScript</code> <code>Monorepo</code> <code>Playwright</code> <code>Docker</code><br>
+<a href="https://github.com/TonyCse/desklib">code ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/home-os-dark.webp"><img alt="Home OS : l'appartement modélisé en voxels" src="assets/projets/home-os-light.webp" width="100%"></picture>
+<br><b>Home OS</b> &nbsp; <sub><code>en ligne</code></sub><br>
+L'appart modélisé en voxels, en 3D, et tout ce qui le fait tourner : routines, inventaire des placards et du frigo, liste de courses, dépenses et entretien.<br>
+<code>Next.js</code> <code>Three.js</code> <code>Prisma</code> <code>Web Push</code>
+</td>
+<td width="50%" valign="top">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projets/page-builder-dark.webp"><img alt="Page builder : le panneau des composants et l'écran de démarrage" src="assets/projets/page-builder-light.webp" width="100%"></picture>
+<br><b>Page builder</b> &nbsp; <sub><code>en local</code></sub><br>
+La bibliothèque de composants réutilisables créée pour l'équipe Spider-VO : −70 % sur le temps d'intégration des sites.<br>
+<code>HTML</code> <code>CSS</code> <code>JavaScript</code>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="./assets/header-stats.svg" width="100%" alt="04 — Stats" />
-</p>
+<br>
 
-<p><img align="top" width="49%" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=TonyCse&show_icons=true&count_private=true&include_all_commits=true&hide=contribs&line_height=29&card_width=500&bg_color=0D0C13&title_color=C4A5FF&text_color=BDB9CC&icon_color=D7FF3E&ring_color=9D6BFF&border_color=211F2C&border_radius=17" /><img align="top" width="1.9%" src="./assets/spacer.svg" alt="" /><img align="top" width="49%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TonyCse&layout=compact&langs_count=8&card_width=500&bg_color=0D0C13&title_color=C4A5FF&text_color=BDB9CC&border_color=211F2C&border_radius=17" /></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titre-github-dark.svg">
+  <img alt="github / stats" src="assets/titre-github-light.svg" height="28">
+</picture>
 
-<!-- 05 · CONTACT -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg">
+  <img alt="Statistiques GitHub de Tony : contributions, séries, commits, pull requests, dépôts, langages, jours et mois les plus actifs" src="assets/github-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <img src="./assets/header-contact.svg" width="100%" alt="05 — Contact" />
-</p>
+<p align="right"><img src="assets/mascotte-stats.svg" height="102" alt="La mascotte de Tony remonte ses lunettes en regardant les stats"></p>
 
-<p><img align="top" width="100%" src="./assets/contact.svg" alt="Let's work together. Open to work: front-end and full-stack roles — Île-de-France, remote or relocation. tonycseresznyak@hotmail.com" /><a href="mailto:tonycseresznyak@hotmail.com"><img align="top" width="24.99%" src="./assets/contact-1-email.svg" alt="Email" /></a><a href="https://www.linkedin.com/in/tony-cseresznyak/" target="_blank"><img align="top" width="24.99%" src="./assets/contact-2-linkedin.svg" alt="LinkedIn" /></a><a href="https://tony-cseresznyak.vercel.app/" target="_blank"><img align="top" width="24.99%" src="./assets/contact-3-portfolio.svg" alt="Portfolio" /></a><a href="https://tony-cseresznyak.vercel.app/img/CSERESZNYAK_Tony_CV_Developpeur_Full_Stack.pdf" target="_blank"><img align="top" width="24.99%" src="./assets/contact-4-resume.svg" alt="Resume (PDF)" /></a></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titre-contact-dark.svg">
+  <img alt="contact" src="assets/titre-contact-light.svg" height="28">
+</picture>
+
+**Une question, une idée, une offre ?**  
+Alternance, CDI ou simple question : le message arrive directement, on en parle.
+
+[`m'écrire ↗`](mailto:tonycseresznyak@hotmail.com) &nbsp; [`linkedin ↗`](https://www.linkedin.com/in/tony-cseresznyak/) &nbsp; [`portfolio ↗`](https://tony-cseresznyak.vercel.app/)
+
+<p align="right"><img src="assets/footer-buddy.svg" height="141" alt="La mascotte de Tony, assise, tape sur son laptop et fait coucou"></p>
+
+<sub>`conçu & codé à la main par Tony · 2026`</sub>

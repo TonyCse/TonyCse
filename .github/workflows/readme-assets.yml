@@ -1,0 +1,29 @@
+name: README — graphe GitHub
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # chaque nuit à 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Génère assets/github-light.svg et assets/github-dark.svg
+        run: node scripts/build-github-svg.mjs
+        env:
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit si quelque chose a changé
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-light.svg assets/github-dark.svg
+          git diff --cached --quiet || (git commit -m "chore: mise à jour du graphe GitHub" && git push)

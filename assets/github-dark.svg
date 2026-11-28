@@ -1,0 +1,544 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="859" viewBox="0 0 880 859" role="img" aria-label="Statistiques GitHub de TonyCse : 337 contributions sur 12 mois, 43 jours actifs, plus longue série 5 jours, 382 commits, 37 dépôts publics">
+<rect x="0.75" y="0.75" width="878.5" height="857.5" rx="16" fill="#151516" stroke="#29292B" stroke-width="1.5"/>
+<rect x="28" y="28" width="7" height="7" fill="#A3A39D"/>
+<text x="44" y="35" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#A3A39D">github / TonyCse</text>
+<text x="852" y="35" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="end" fill="#A3A39D">relevé du 28 nov. 2026</text>
+<text x="28" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#EDEDE9">337 contributions <tspan font-weight="400" fill="#A3A39D">sur les 12 derniers mois</tspan></text>
+<rect x="62" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="62" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="62" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="62" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="62" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="62" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="62" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="77" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="77" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="77" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="77" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="77" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="77" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="77" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="92" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="92" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">déc.</text>
+<rect x="92" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="92" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="92" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="92" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="92" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="92" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="107" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="107" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="107" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="107" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="107" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="107" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="107" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="122" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="122" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="122" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="122" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="122" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="122" y="179" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="122" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="137" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="137" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="137" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="137" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="137" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="137" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="137" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="152" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="152" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">janv.</text>
+<rect x="152" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="152" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="152" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="152" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="152" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="152" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="167" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="167" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="167" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="167" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="167" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="167" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="167" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="182" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="182" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="182" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="182" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="182" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="182" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="182" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="197" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="197" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="197" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="197" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="197" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="197" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="197" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="212" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="212" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">févr.</text>
+<rect x="212" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="212" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="212" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="212" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="212" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="212" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="227" y="104" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="227" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="227" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="227" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="227" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="227" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="227" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="242" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="242" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="242" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="242" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="242" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="242" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="242" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="257" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="257" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="257" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="257" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="257" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="257" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="257" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="272" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="272" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">mars</text>
+<rect x="272" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="272" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="272" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="272" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="272" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="272" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="287" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="287" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="287" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="287" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="287" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="287" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="287" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="302" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="302" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="302" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="302" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="302" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="302" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="302" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="317" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="317" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="317" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="317" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="317" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="317" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="317" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="332" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="332" y="119" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="332" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="332" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="332" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="332" y="179" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="332" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="347" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="347" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">avr.</text>
+<rect x="347" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="347" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="347" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="347" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="347" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="347" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="362" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="362" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="362" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="362" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="362" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="362" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="362" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="377" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="377" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="377" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="377" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="377" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="377" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="377" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="392" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="392" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="392" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="392" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="392" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="392" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="392" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="407" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="407" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">mai</text>
+<rect x="407" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="407" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="407" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="407" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="407" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="407" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="422" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="422" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="422" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="422" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="422" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="422" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="422" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="437" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="437" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="437" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="437" y="149" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="437" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="437" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="437" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="452" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="452" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="452" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="452" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="452" y="164" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="452" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="452" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="467" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="467" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="467" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="467" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="467" y="164" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="467" y="179" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="467" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="482" y="104" width="12" height="12" rx="2.5" fill="#565655"/>
+<text x="482" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">juin</text>
+<rect x="482" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="482" y="134" width="12" height="12" rx="2.5" fill="#EDEDE9"/>
+<rect x="482" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="482" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="482" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="482" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="497" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="497" y="119" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="497" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="497" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="497" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="497" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="497" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="512" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="512" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="512" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="512" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="512" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="512" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="512" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="527" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="527" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="527" y="134" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="527" y="149" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="527" y="164" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="527" y="179" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="527" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="542" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="542" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">juil.</text>
+<rect x="542" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="542" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="542" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="542" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="542" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="542" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="557" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="557" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="557" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="557" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="557" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="557" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="557" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="572" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="572" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="572" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="572" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="572" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="572" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="572" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="587" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="587" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="587" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="587" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="587" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="587" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="587" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="602" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="602" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">août</text>
+<rect x="602" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="602" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="602" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="602" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="602" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="602" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="617" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="617" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="617" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="617" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="617" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="617" y="179" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="617" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="632" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="632" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="632" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="632" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="632" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="632" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="632" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="647" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="647" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="647" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="647" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="647" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="647" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="647" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="662" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="662" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="662" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="662" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="662" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="662" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="662" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="677" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="677" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">sept.</text>
+<rect x="677" y="119" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="677" y="134" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="677" y="149" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="677" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="677" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="677" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="692" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="692" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="692" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="692" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="692" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="692" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="692" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="707" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="707" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="707" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="707" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="707" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="707" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="707" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="722" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="722" y="119" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="722" y="134" width="12" height="12" rx="2.5" fill="#BDBDBB"/>
+<rect x="722" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="722" y="164" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="722" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="722" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="737" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="737" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">oct.</text>
+<rect x="737" y="119" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="737" y="134" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="737" y="149" width="12" height="12" rx="2.5" fill="#BDBDBB"/>
+<rect x="737" y="164" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="737" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="737" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="752" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="752" y="119" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="752" y="134" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="752" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="752" y="164" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="752" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="752" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="767" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="767" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="767" y="134" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="767" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="767" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="767" y="179" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="767" y="194" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="782" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="782" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="782" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="782" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="782" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="782" y="179" width="12" height="12" rx="2.5" fill="#BDBDBB"/>
+<rect x="782" y="194" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="797" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<text x="797" y="95" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">nov.</text>
+<rect x="797" y="119" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="797" y="134" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="797" y="149" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="797" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="797" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="797" y="194" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="812" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="812" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="812" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="812" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="812" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="812" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="812" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="827" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="827" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="827" y="134" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="827" y="149" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="827" y="164" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="827" y="179" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="827" y="194" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="842" y="104" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="842" y="119" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="842" y="134" width="12" height="12" rx="2.5" fill="#EDEDE9"/>
+<rect x="842" y="149" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="842" y="164" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="842" y="179" width="12" height="12" rx="2.5" fill="#BDBDBB"/>
+<rect x="842" y="194" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<text x="28" y="129" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="400" text-anchor="start" fill="#A3A39D">lun.</text>
+<text x="28" y="159" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="400" text-anchor="start" fill="#A3A39D">mer.</text>
+<text x="28" y="189" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="400" text-anchor="start" fill="#A3A39D">ven.</text>
+<text x="730" y="233" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="end" fill="#A3A39D">moins</text>
+<rect x="738" y="223" width="12" height="12" rx="2.5" fill="#1E1E20"/>
+<rect x="754" y="223" width="12" height="12" rx="2.5" fill="#565655"/>
+<rect x="770" y="223" width="12" height="12" rx="2.5" fill="#8C8C8A"/>
+<rect x="786" y="223" width="12" height="12" rx="2.5" fill="#BDBDBB"/>
+<rect x="802" y="223" width="12" height="12" rx="2.5" fill="#EDEDE9"/>
+<text x="822" y="233" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">plus</text>
+<rect x="28" y="259" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="42" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">337</text>
+<text x="42" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">contributions / an</text>
+<rect x="167" y="259" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="181" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">43</text>
+<text x="181" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">jours actifs</text>
+<rect x="306" y="259" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="320" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">5 j</text>
+<text x="320" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">série en cours</text>
+<rect x="445" y="259" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="459" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">5 j</text>
+<text x="459" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">plus longue série</text>
+<rect x="584" y="259" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="598" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">35</text>
+<text x="598" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">record · 24 nov.</text>
+<rect x="723" y="259" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="737" y="295" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">7,8</text>
+<text x="737" y="316" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">par jour actif</text>
+<rect x="28" y="341" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="42" y="377" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">382</text>
+<text x="42" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">commits au total</text>
+<rect x="167" y="341" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="181" y="377" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">7</text>
+<text x="181" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">pull requests</text>
+<rect x="306" y="341" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="320" y="377" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">37</text>
+<text x="320" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">dépôts publics</text>
+<rect x="445" y="341" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="459" y="377" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">5</text>
+<text x="459" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">étoiles reçues</text>
+<rect x="584" y="341" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="598" y="377" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#EDEDE9">2</text>
+<text x="598" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">followers</text>
+<rect x="723" y="341" width="129" height="72" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="737" y="377" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" text-anchor="start" fill="#EDEDE9">nov. 2021</text>
+<text x="737" y="398" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#A3A39D">sur GitHub depuis</text>
+<rect x="28" y="433" width="406" height="196" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="46" y="463" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#EDEDE9">Langages</text>
+<text x="416" y="463" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="end" fill="#A3A39D">volume de code, dépôts publics</text>
+<clipPath id="bar-dark"><rect x="46" y="481" width="370" height="10" rx="5"/></clipPath><g clip-path="url(#bar-dark)">
+<rect x="46" y="481" width="99.64780562504008" height="10" fill="#EDEDE9"/>
+<rect x="147.64780562504006" y="481" width="73.66339020375003" height="10" fill="#b1b1ae"/>
+<rect x="223.3111958287901" y="481" width="51.705443044063884" height="10" fill="#858584"/>
+<rect x="277.01663887285395" y="481" width="46.991746039381695" height="10" fill="#636362"/>
+<rect x="326.00838491223567" y="481" width="26.9680099451963" height="10" fill="#494949"/>
+<rect x="354.97639485743196" y="481" width="23.08145947804645" height="10" fill="#353536"/>
+<rect x="380.0578543354784" y="481" width="33.942145664521554" height="10" fill="#29292B"/>
+</g>
+<rect x="46" y="510" width="9" height="9" rx="2" fill="#EDEDE9"/>
+<text x="62" y="519" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">TypeScript <tspan fill="#A3A39D">27,5 %</tspan></text>
+<rect x="231" y="510" width="9" height="9" rx="2" fill="#b1b1ae"/>
+<text x="247" y="519" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">JavaScript <tspan fill="#A3A39D">20,4 %</tspan></text>
+<rect x="46" y="536" width="9" height="9" rx="2" fill="#858584"/>
+<text x="62" y="545" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">CSS <tspan fill="#A3A39D">14,5 %</tspan></text>
+<rect x="231" y="536" width="9" height="9" rx="2" fill="#636362"/>
+<text x="247" y="545" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">PHP <tspan fill="#A3A39D">13,2 %</tspan></text>
+<rect x="46" y="562" width="9" height="9" rx="2" fill="#494949"/>
+<text x="62" y="571" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">HTML <tspan fill="#A3A39D">7,8 %</tspan></text>
+<rect x="231" y="562" width="9" height="9" rx="2" fill="#353536"/>
+<text x="247" y="571" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">Python <tspan fill="#A3A39D">6,8 %</tspan></text>
+<rect x="46" y="588" width="9" height="9" rx="2" fill="#29292B"/>
+<text x="62" y="597" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">autres <tspan fill="#A3A39D">9,7 %</tspan></text>
+<rect x="446" y="433" width="406" height="196" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="464" y="463" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#EDEDE9">Dernière activité</text>
+<text x="834" y="463" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="end" fill="#A3A39D">dépôts</text>
+<path d="M464 477.5H834" stroke="#29292B"/>
+<text x="464" y="497" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">portfolio-tony <tspan fill="#A3A39D">· TypeScript</tspan></text>
+<text x="834" y="497" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#A3A39D">28 nov.</text>
+<path d="M464 507.5H834" stroke="#29292B"/>
+<text x="464" y="527" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">desklib <tspan fill="#A3A39D">· TypeScript</tspan></text>
+<text x="834" y="527" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#A3A39D">28 nov.</text>
+<path d="M464 537.5H834" stroke="#29292B"/>
+<text x="464" y="557" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">GLHF <tspan fill="#A3A39D">· TypeScript</tspan></text>
+<text x="834" y="557" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#A3A39D">14 août</text>
+<path d="M464 567.5H834" stroke="#29292B"/>
+<text x="464" y="587" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">Portfolio-React <tspan fill="#A3A39D">· JavaScript</tspan></text>
+<text x="834" y="587" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#A3A39D">3 juil.</text>
+<path d="M464 597.5H834" stroke="#29292B"/>
+<text x="464" y="617" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#EDEDE9">exam1-CC <tspan fill="#A3A39D">· JavaScript</tspan></text>
+<text x="834" y="617" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#A3A39D">15 juin</text>
+<rect x="28" y="641" width="324.8" height="190" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="46" y="671" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#EDEDE9">Jours de la semaine</text>
+<text x="334.8" y="671" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="end" fill="#A3A39D">contributions</text>
+<path d="M46 797.5H334.8" stroke="#29292B"/>
+<rect x="53.83885714285715" y="779.9268292682926" width="25.579428571428572" height="17.073170731707318" rx="3" fill="#6b6b6a"/>
+<text x="66.62857142857143" y="773.9268292682926" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">25</text>
+<text x="66.62857142857143" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">L</text>
+<rect x="95.09600000000002" y="713" width="25.579428571428572" height="84" rx="3" fill="#EDEDE9"/>
+<text x="107.8857142857143" y="707" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#EDEDE9">123</text>
+<text x="107.8857142857143" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">M</text>
+<rect x="136.35314285714287" y="761.4878048780488" width="25.579428571428572" height="35.51219512195122" rx="3" fill="#6b6b6a"/>
+<text x="149.14285714285717" y="755.4878048780488" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">52</text>
+<text x="149.14285714285717" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">M</text>
+<rect x="177.6102857142857" y="771.7317073170732" width="25.579428571428572" height="25.26829268292683" rx="3" fill="#6b6b6a"/>
+<text x="190.4" y="765.7317073170732" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">37</text>
+<text x="190.4" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">J</text>
+<rect x="218.86742857142858" y="745.0975609756098" width="25.579428571428572" height="51.90243902439025" rx="3" fill="#6b6b6a"/>
+<text x="231.65714285714287" y="739.0975609756098" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">76</text>
+<text x="231.65714285714287" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">V</text>
+<rect x="260.1245714285714" y="786.0731707317074" width="25.579428571428572" height="10.926829268292684" rx="3" fill="#6b6b6a"/>
+<text x="272.9142857142857" y="780.0731707317074" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">16</text>
+<text x="272.9142857142857" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">S</text>
+<rect x="301.3817142857143" y="791.5365853658536" width="25.579428571428572" height="5.463414634146342" rx="3" fill="#6b6b6a"/>
+<text x="314.1714285714286" y="785.5365853658536" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">8</text>
+<text x="314.1714285714286" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">D</text>
+<rect x="364.8" y="641" width="487.2" height="190" rx="12" fill="#0B0B0C" stroke="#29292B"/>
+<text x="382.8" y="671" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" text-anchor="start" fill="#EDEDE9">Mois par mois</text>
+<text x="834" y="671" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="end" fill="#A3A39D">12 derniers mois</text>
+<path d="M382.8 797.5H834" stroke="#29292B"/>
+<rect x="389.944" y="793.1818181818181" width="23.312" height="3.8181818181818183" rx="3" fill="#6b6b6a"/>
+<text x="401.6" y="787.1818181818181" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">5</text>
+<text x="401.6" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">déc</text>
+<rect x="427.54400000000004" y="797" width="23.312" height="0" rx="3" fill="#6b6b6a"/>
+<text x="439.20000000000005" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">janv</text>
+<rect x="465.144" y="791.6545454545454" width="23.312" height="5.345454545454545" rx="3" fill="#6b6b6a"/>
+<text x="476.8" y="785.6545454545454" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">7</text>
+<text x="476.8" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">févr</text>
+<rect x="502.74399999999997" y="794" width="23.312" height="3" rx="3" fill="#6b6b6a"/>
+<text x="514.4" y="788" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">1</text>
+<text x="514.4" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">mars</text>
+<rect x="540.344" y="789.3636363636364" width="23.312" height="7.636363636363637" rx="3" fill="#6b6b6a"/>
+<text x="552" y="783.3636363636364" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">10</text>
+<text x="552" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">avr</text>
+<rect x="577.944" y="786.3090909090909" width="23.312" height="10.69090909090909" rx="3" fill="#6b6b6a"/>
+<text x="589.5999999999999" y="780.3090909090909" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">14</text>
+<text x="589.5999999999999" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">mai</text>
+<rect x="615.5440000000001" y="748.1272727272727" width="23.312" height="48.87272727272727" rx="3" fill="#6b6b6a"/>
+<text x="627.2" y="742.1272727272727" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">64</text>
+<text x="627.2" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">juin</text>
+<rect x="653.144" y="789.3636363636364" width="23.312" height="7.636363636363637" rx="3" fill="#6b6b6a"/>
+<text x="664.8" y="783.3636363636364" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">10</text>
+<text x="664.8" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">juil</text>
+<rect x="690.744" y="794" width="23.312" height="3" rx="3" fill="#6b6b6a"/>
+<text x="702.4" y="788" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">1</text>
+<text x="702.4" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">août</text>
+<rect x="728.344" y="774.0909090909091" width="23.312" height="22.909090909090907" rx="3" fill="#6b6b6a"/>
+<text x="740" y="768.0909090909091" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">30</text>
+<text x="740" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">sept</text>
+<rect x="765.944" y="713" width="23.312" height="84" rx="3" fill="#EDEDE9"/>
+<text x="777.5999999999999" y="707" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#EDEDE9">110</text>
+<text x="777.5999999999999" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">oct</text>
+<rect x="803.5440000000001" y="732.0909090909091" width="23.312" height="64.9090909090909" rx="3" fill="#6b6b6a"/>
+<text x="815.2" y="726.0909090909091" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">85</text>
+<text x="815.2" y="815" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#A3A39D">nov</text>
+</svg>
