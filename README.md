@@ -11,7 +11,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img alt="Tony Cseresznyak, développeur full stack orienté front end. Je conçois des interfaces claires, rapides et agréables à utiliser." src="assets/header-light.svg" width="100%">
-  Développeur full-stack junior, le front est mon terrain de jeu. J'aime transformer des idées en applications web claires, rapides et fiables, avec une attention particulière pour l'interface et l'expérience utilisateur.
 </picture>
 
 Développeur full-stack junior, le front est mon terrain de jeu. J'aime transformer des idées en applications web claires, rapides et fiables, avec une attention particulière pour l'interface et l'expérience utilisateur.
