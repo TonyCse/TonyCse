@@ -110,7 +110,7 @@ function mix(a, b, t) {
 
 function render(s, theme) {
   const c = THEMES[theme];
-  const W = 880, P = 28, CELL = 12, GAP = 3;
+  const W = 820, P = 26, CELL = 11, GAP = 3;
   const parts = [];
   const txt = (x, y, t, { size = 12, fam = MONO, fill = c.muted, anchor = 'start', weight = 400 } = {}) =>
     parts.push(`<text x="${x}" y="${y}" font-family="${fam}" font-size="${size}" font-weight="${weight}" text-anchor="${anchor}" fill="${fill}">${t}</text>`);
@@ -161,10 +161,16 @@ function render(s, theme) {
     const [n, l] = T[key];
     const big = String(n).length > 6 ? 17 : 24;
     parts.push(`<rect x="${x}" y="${yy}" width="${tw}" height="${th}" rx="12" fill="${c.tile}" stroke="${c.line}"/>`);
-    txt(x + 14, yy + 36, esc(n), { size: big, fam: SANS, fill: c.ink, weight: 600 });
-    txt(x + 14, yy + 57, esc(l), { size: 10 });
+    txt(x + 12, yy + 36, esc(n), { size: big, fam: SANS, fill: c.ink, weight: 600 });
+    txt(x + 12, yy + 57, esc(l), { size: 9.5 });
   });
-  y += Math.ceil(TILES.length / per) * (th + tg) + 10;
+  y += Math.ceil(TILES.length / per) * (th + tg) + 6;
+
+  // mascotte qui code et boit son café, centrée au-dessus des panneaux
+  if (MASCOT) {
+    parts.push(MASCOT.svg.replace('<svg xmlns="http://www.w3.org/2000/svg"', `<svg x="${((W - MASCOT.w) / 2).toFixed(0)}" y="${y}"`));
+    y += MASCOT.h + 8;
+  }
 
   // langages + dernière activité
   const cw = (W - 2 * P - 12) / 2, ch = 196;
@@ -219,10 +225,30 @@ ${parts.join('\n')}
 </svg>`;
 }
 
+// ---------------------------------------------------------------- bande pleine largeur de la grande carte du README
+const FULL = 900, MARGIN = 40;
+function slice(card, theme) {
+  const c = THEMES[theme];
+  const h = Number(card.match(/height="([\d.]+)"/)[1]);
+  const H = Math.ceil((h + 20) / 20) * 20;
+  const bg = theme === 'light' ? '#F5F5F2' : '#0B0B0C', dot = theme === 'light' ? '#D2D2CB' : '#252527';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${FULL}" height="${H}" viewBox="0 0 ${FULL} ${H}" role="img" aria-label="${card.match(/aria-label="([^"]*)"/)[1]}">
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="${dot}"/></pattern></defs>
+<rect width="${FULL}" height="${H}" fill="${bg}"/><rect width="${FULL}" height="${H}" fill="url(#dots)"/>
+${card.replace('<svg xmlns="http://www.w3.org/2000/svg"', `<svg x="${MARGIN}" y="0"`)}
+<path d="M0.75 0V${H}M${FULL - 0.75} 0V${H}" fill="none" stroke="${c.line}" stroke-width="1.5"/>
+</svg>`;
+}
+
 // ---------------------------------------------------------------- main
+let MASCOT = null;
+try {
+  const svg = (await readFile(`${OUT}/mascotte-stats.svg`, 'utf8')).trim();
+  MASCOT = { svg, w: Number(svg.match(/width="([\d.]+)"/)[1]), h: Number(svg.match(/height="([\d.]+)"/)[1]) };
+} catch { /* pas de mascotte : rien à insérer */ }
 const fxIdx = process.argv.indexOf('--fixture');
 const raw = fxIdx > -1 ? JSON.parse(await readFile(process.argv[fxIdx + 1], 'utf8')) : await fetchStats();
 const stats = derive(raw);
 await mkdir(OUT, { recursive: true });
-for (const t of Object.keys(THEMES)) await writeFile(`${OUT}/github-${t}.svg`, render(stats, t));
+for (const t of Object.keys(THEMES)) await writeFile(`${OUT}/github-${t}.svg`, slice(render(stats, t), t));
 console.log(`ok — ${stats.total} contributions, ${stats.active} jours actifs, série max ${stats.longest} j`);
