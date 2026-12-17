@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="1040" viewBox="0 0 830 1040" role="img" aria-label="Statistiques GitHub de TonyCse : 407 contributions sur 12 mois, 54 jours actifs, plus longue série 8 jours, 450 commits, 38 dépôts publics">
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="1040" viewBox="0 0 830 1040" role="img" aria-label="Statistiques GitHub de TonyCse : 408 contributions sur 12 mois, 55 jours actifs, plus longue série 8 jours, 450 commits, 38 dépôts publics">
 <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#D2D2CB"/></pattern></defs>
 <rect width="830" height="1040" fill="#F5F5F2"/><rect width="830" height="1040" fill="url(#dots)"/>
-<svg x="40" y="0" width="750" height="1011" viewBox="0 0 750 1011" role="img" aria-label="Statistiques GitHub de TonyCse : 407 contributions sur 12 mois, 54 jours actifs, plus longue série 8 jours, 450 commits, 38 dépôts publics">
+<svg x="40" y="0" width="750" height="1011" viewBox="0 0 750 1011" role="img" aria-label="Statistiques GitHub de TonyCse : 408 contributions sur 12 mois, 55 jours actifs, plus longue série 8 jours, 450 commits, 38 dépôts publics">
 <rect x="0.75" y="0.75" width="748.5" height="1009.5" rx="16" fill="#FFFFFF" stroke="#E1E1DB" stroke-width="1.5"/>
 <rect x="24" y="28" width="7" height="7" fill="#5E5E59"/>
 <text x="40" y="35" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="start" fill="#5E5E59">github / TonyCse</text>
-<text x="726" y="35" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="end" fill="#5E5E59">relevé du 16 déc. 2026</text>
-<text x="24" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#121212">407 contributions <tspan font-weight="400" fill="#5E5E59">sur les 12 derniers mois</tspan></text>
+<text x="726" y="35" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="end" fill="#5E5E59">relevé du 17 déc. 2026</text>
+<text x="24" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="600" fill="#121212">408 contributions <tspan font-weight="400" fill="#5E5E59">sur les 12 derniers mois</tspan></text>
 <rect x="58" y="104" width="10" height="10" rx="2.5" fill="#E4E4DE"/>
 <rect x="58" y="117" width="10" height="10" rx="2.5" fill="#E4E4DE"/>
 <rect x="58" y="130" width="10" height="10" rx="2.5" fill="#E4E4DE"/>
@@ -386,7 +386,8 @@
 <rect x="734" y="104" width="10" height="10" rx="2.5" fill="#E4E4DE"/>
 <rect x="734" y="117" width="10" height="10" rx="2.5" fill="#E4E4DE"/>
 <rect x="734" y="130" width="10" height="10" rx="2.5" fill="#E4E4DE"/>
-<rect x="734" y="143" width="10" height="10" rx="2.5" fill="#E4E4DE"/>
+<rect x="734" y="143" width="10" height="10" rx="2.5" fill="#B8B8B8"/>
+<rect x="734" y="156" width="10" height="10" rx="2.5" fill="#E4E4DE"/>
 <text x="24" y="127" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="400" text-anchor="start" fill="#5E5E59">lun.</text>
 <text x="24" y="153" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="400" text-anchor="start" fill="#5E5E59">mer.</text>
 <text x="24" y="179" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="400" text-anchor="start" fill="#5E5E59">ven.</text>
@@ -398,13 +399,13 @@
 <rect x="678" y="209" width="10" height="10" rx="2.5" fill="#121212"/>
 <text x="696" y="219" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="start" fill="#5E5E59">plus</text>
 <rect x="24" y="245" width="168" height="66" rx="12" fill="#F5F5F2" stroke="#E1E1DB"/>
-<text x="36" y="281" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">407</text>
+<text x="36" y="281" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">408</text>
 <text x="36" y="302" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="400" text-anchor="start" fill="#5E5E59">contributions / an</text>
 <rect x="202" y="245" width="168" height="66" rx="12" fill="#F5F5F2" stroke="#E1E1DB"/>
-<text x="214" y="281" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">54</text>
+<text x="214" y="281" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">55</text>
 <text x="214" y="302" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="400" text-anchor="start" fill="#5E5E59">jours actifs</text>
 <rect x="380" y="245" width="168" height="66" rx="12" fill="#F5F5F2" stroke="#E1E1DB"/>
-<text x="392" y="281" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">0 j</text>
+<text x="392" y="281" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">1 j</text>
 <text x="392" y="302" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="400" text-anchor="start" fill="#5E5E59">série en cours</text>
 <rect x="558" y="245" width="168" height="66" rx="12" fill="#F5F5F2" stroke="#E1E1DB"/>
 <text x="570" y="281" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">8 j</text>
@@ -413,7 +414,7 @@
 <text x="36" y="357" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">35</text>
 <text x="36" y="378" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="400" text-anchor="start" fill="#5E5E59">record · 24 nov.</text>
 <rect x="202" y="321" width="168" height="66" rx="12" fill="#F5F5F2" stroke="#E1E1DB"/>
-<text x="214" y="357" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">7,5</text>
+<text x="214" y="357" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">7,4</text>
 <text x="214" y="378" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="9.5" font-weight="400" text-anchor="start" fill="#5E5E59">par jour actif</text>
 <rect x="380" y="321" width="168" height="66" rx="12" fill="#F5F5F2" stroke="#E1E1DB"/>
 <text x="392" y="357" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" text-anchor="start" fill="#121212">450</text>
@@ -493,8 +494,8 @@
 <rect x="82.79999999999998" y="869" width="21.257142857142856" height="84" rx="3" fill="#121212"/>
 <text x="93.42857142857142" y="863" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#121212">152</text>
 <text x="93.42857142857142" y="971" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">M</text>
-<rect x="117.08571428571427" y="923.1578947368421" width="21.257142857142856" height="29.842105263157894" rx="3" fill="#a0a0a0"/>
-<text x="127.71428571428571" y="917.1578947368421" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">54</text>
+<rect x="117.08571428571427" y="922.6052631578947" width="21.257142857142856" height="30.394736842105264" rx="3" fill="#a0a0a0"/>
+<text x="127.71428571428571" y="916.6052631578947" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">55</text>
 <text x="127.71428571428571" y="971" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">M</text>
 <rect x="151.37142857142857" y="929.7894736842105" width="21.257142857142856" height="23.210526315789476" rx="3" fill="#a0a0a0"/>
 <text x="162" y="923.7894736842105" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">42</text>
@@ -544,8 +545,8 @@
 <rect x="650.985" y="869.7636363636364" width="19.53" height="83.23636363636363" rx="3" fill="#a0a0a0"/>
 <text x="660.75" y="863.7636363636364" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">109</text>
 <text x="660.75" y="971" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">nov</text>
-<rect x="682.485" y="917.8727272727273" width="19.53" height="35.127272727272725" rx="3" fill="#a0a0a0"/>
-<text x="692.25" y="911.8727272727273" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">46</text>
+<rect x="682.485" y="917.1090909090909" width="19.53" height="35.89090909090909" rx="3" fill="#a0a0a0"/>
+<text x="692.25" y="911.1090909090909" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">47</text>
 <text x="692.25" y="971" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5E5E59">déc</text>
 </svg>
 <path d="M0.75 0V1040M829.25 0V1040" fill="none" stroke="#E1E1DB" stroke-width="1.5"/>
